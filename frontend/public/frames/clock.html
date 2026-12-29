@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en">
+  <head><meta charset="UTF-8" /><title>Clock</title></head>
+  <body style="font-family: sans-serif; text-align: center">
+    <h1>Clock</h1>
+    <p id="time"></p>
+    <script>
+      const show = () => { document.getElementById('time').textContent = new Date().toLocaleTimeString(); };
+      show();
+      setInterval(show, 1000);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+  <head><meta charset="UTF-8" /><title>Message</title></head>
+  <body style="font-family: sans-serif">
+    <h1>Message</h1>
+    <label for="text">Text for the main page</label>
+    <input id="text" value="Hello" />
+    <button id="send">Send</button>
+    <script>
+      // postMessage is the safe way for a frame to talk to the page around it
+      document.getElementById('send').onclick = () =>
+        parent.postMessage({ text: document.getElementById('text').value }, location.origin);
+    </script>
+  </body>
+</html>

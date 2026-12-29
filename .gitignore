@@ -1,0 +1,13 @@
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Created when the app runs
+/backend/data/
+
+# Node
+node_modules/
+dist/
+
+.env
